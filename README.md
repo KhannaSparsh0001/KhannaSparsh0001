@@ -49,7 +49,7 @@ Building production systems across edge AI, computer vision, and full-stack web 
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/KhannaSparsh0001/me">Personal Portfolio OS</a> &nbsp;·&nbsp; <a href="https://www.sparshkhanna.xyz/">Live Demo ↗</a></h3>
+      <h3><a href="https://github.com/KhannaSparsh0001/me">Personal Portfolio OS</a> &nbsp;·&nbsp; <a href="https://www.khannasparsh.cv/">Live Demo ↗</a></h3>
       <p>Static Windows 95 operating system simulation running entirely in the browser—complete with draggable windows, functional desktop apps, and zero-backend guestbook persistence via the GitHub Issues API.</p>
       <p><code>TypeScript</code> <code>React</code> <code>GitHub Issues API</code></p>
     </td>
