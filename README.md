@@ -70,8 +70,31 @@ Building production systems across edge AI, computer vision, and full-stack web 
 
 ---
 
+## Engineering Highlights
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Edge AI &amp; Voice</h4>
+      <p>Designing low-footprint local inference pipelines—including a <b>~218 KB</b> ONNX wake-word DNN and offline desktop AI agents with Ollama &amp; Sarvam AI.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Forensic OSINT &amp; Web3</h4>
+      <p>Combining <b>512-d ArcFace</b> facial biometrics with Ethereum notarization and IPFS for verifiable, tamper-evident OSINT investigations.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Systems &amp; Creative Web</h4>
+      <p>Compiling native C/C++ engines to <b>WebAssembly</b> via Emscripten and shipping zero-backend TypeScript/React applications.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Achievements & Certifications
 
-- **Hackathon Winner** — Base44, Sarvam AI, and Expo tracks
-- **LangChain Academy** — Certification
-- **GirlScript Summer of Code (GSSoC '24)** — Contributor (*Code Luminary*, *Git Explorer*, *Pull Expert*, Postman Challenge)
+| Credential | Details |
+| :--- | :--- |
+| **Hackathon Winner** | Base44, Sarvam AI, and Expo tracks |
+| **LangChain Academy** | Certified in LLM application development |
+| **GSSoC '24 Contributor** | *Code Luminary*, *Git Explorer*, *Pull Expert*, Postman Challenge |
