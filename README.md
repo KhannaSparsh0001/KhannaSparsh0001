@@ -8,7 +8,7 @@ Building production systems across edge AI, computer vision, and full-stack web 
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sparshkhanna.xyz-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sparshkhanna.xyz/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-khannasparsh.cv-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.khannasparsh.cv/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sparsh-khanna-127660248/)
 [![Email](https://img.shields.io/badge/Email-khannasparsh0001%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khannasparsh0001@gmail.com)
 
