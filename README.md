@@ -8,7 +8,7 @@ Building production systems across edge AI, computer vision, and full-stack web 
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sparshkhanna.xyz-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sparshkhanna.xyz/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-khannasparsh.cv-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.khannasparsh.cv/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sparsh-khanna-127660248/)
 [![Email](https://img.shields.io/badge/Email-khannasparsh0001%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khannasparsh0001@gmail.com)
 
@@ -49,7 +49,7 @@ Building production systems across edge AI, computer vision, and full-stack web 
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/KhannaSparsh0001/me">Personal Portfolio OS</a> &nbsp;·&nbsp; <a href="https://www.sparshkhanna.xyz/">Live Demo ↗</a></h3>
+      <h3><a href="https://github.com/KhannaSparsh0001/me">Personal Portfolio OS</a> &nbsp;·&nbsp; <a href="https://www.khannasparsh.cv/">Live Demo ↗</a></h3>
       <p>Static Windows 95 operating system simulation running entirely in the browser—complete with draggable windows, functional desktop apps, and zero-backend guestbook persistence via the GitHub Issues API.</p>
       <p><code>TypeScript</code> <code>React</code> <code>GitHub Issues API</code></p>
     </td>
