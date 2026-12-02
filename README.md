@@ -1,59 +1,81 @@
+<div align="center">
+
 # Sparsh Khanna
 
-**AI/ML Engineer | Full-Stack Developer | Forensic OSINT Researcher**
+**AI/ML Engineer &nbsp;·&nbsp; Full-Stack Developer &nbsp;·&nbsp; Forensic OSINT Researcher**
 
-Building production systems across edge AI, computer vision, and full-stack web applications—with a focus on privacy-preserving local inference, applied biometrics, and systems engineering.
+Building production systems across edge AI, computer vision, and full-stack web applications—focused on privacy-preserving local inference, applied biometrics, and systems engineering.
 
-[Portfolio](https://www.sparshkhanna.xyz/) · [LinkedIn](https://www.linkedin.com/in/sparsh-khanna-127660248/) · [Email](mailto:khannasparsh0001@gmail.com)
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-sparshkhanna.xyz-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sparshkhanna.xyz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sparsh-khanna-127660248/)
+[![Email](https://img.shields.io/badge/Email-khannasparsh0001%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khannasparsh0001@gmail.com)
+
+</div>
 
 ---
 
 ## Selected Projects
 
-### [Social Detective (FaceTrace)](https://github.com/KhannaSparsh0001/social-detective)
-`Python` · `InsightFace` · `Web3.py` · `Solidity` · `IPFS`
-
-Forensic OSINT framework combining facial biometrics, visual reverse search, and blockchain-backed evidence verification.
-- Implemented a 512-d ArcFace biometric pipeline, deep Instagram mining, and zero-CAPTCHA visual reverse search.
-- Added cryptographic tamper detection (`facetrace verify`) with Ethereum notarization and a Web3 knowledge graph.
-
-### [Blinky — AI Desktop Tutor & Agent](https://github.com/KhannaSparsh0001/Blinky)
-`Tauri` · `React` · `Python` · `Ollama` · `Sarvam AI`
-
-Offline-first AI desktop tutor and automation agent providing real-time visual guidance and voice interaction. *(Hackathon Winner)*
-- Built screen-tutor mode using OCR/AI overlays, local inference via Ollama, and multilingual voice support via Sarvam AI.
-- Shipped alongside a React Native companion app for cross-device workflows.
-
-### [Blinky Wake Word Engine](https://github.com/KhannaSparsh0001/wakeword_blinky_model)
-`Python` · `PyTorch` · `ONNX` · `OpenWakeWord`
-
-Low-footprint, edge-computed acoustic classifier for real-time `"Hey Blinky"` wake-phrase detection.
-- Trained a ~218 KB custom DNN on 5,000+ synthetic audio samples.
-- Optimized for edge inference via ONNX with CUDA and DirectML GPU acceleration.
-
-### [Freedoom WebAssembly](https://github.com/KhannaSparsh0001/freedoom_implementation)
-`C/C++` · `WebAssembly` · `Emscripten` · `JavaScript`
-
-Browser-native port of Chocolate Doom compiled to WebAssembly.
-- Configured Emscripten compilation and asset preloading to run natively in the browser with no external plugins.
-
-### [Personal Portfolio OS](https://github.com/KhannaSparsh0001/me) · [Live Demo](https://www.sparshkhanna.xyz/)
-`TypeScript` · `React` · `GitHub Issues API`
-
-Static Windows 95 operating system simulation running entirely in the browser.
-- Built draggable windows, functional desktop applications, and zero-backend guestbook persistence using the GitHub Issues API.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KhannaSparsh0001/social-detective">Social Detective (FaceTrace)</a></h3>
+      <p>Forensic OSINT framework combining 512-d ArcFace facial biometrics, zero-CAPTCHA visual reverse search, and Ethereum blockchain notarization.</p>
+      <p><b>Highlights:</b> Deep Instagram mining, cryptographic tamper detection (<code>facetrace verify</code>), and a Web3 knowledge graph.</p>
+      <p><code>Python</code> <code>InsightFace</code> <code>Web3.py</code> <code>Solidity</code> <code>IPFS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KhannaSparsh0001/Blinky">Blinky — AI Desktop Tutor &amp; Agent</a></h3>
+      <p>Offline-first AI desktop tutor and automation agent delivering real-time visual guidance and multilingual voice interaction. <i>(Hackathon Winner)</i></p>
+      <p><b>Highlights:</b> Screen-tutor OCR/AI overlays, local Ollama inference, Sarvam AI voice, and a React Native companion app.</p>
+      <p><code>Tauri</code> <code>React</code> <code>Python</code> <code>Ollama</code> <code>Sarvam AI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KhannaSparsh0001/wakeword_blinky_model">Blinky Wake Word Engine</a></h3>
+      <p>Low-footprint, edge-computed acoustic classifier for real-time <code>"Hey Blinky"</code> wake-phrase detection.</p>
+      <p><b>Highlights:</b> ~218 KB custom DNN trained on 5,000+ synthetic samples with ONNX inference and CUDA / DirectML acceleration.</p>
+      <p><code>Python</code> <code>PyTorch</code> <code>ONNX</code> <code>OpenWakeWord</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KhannaSparsh0001/freedoom_implementation">Freedoom WebAssembly</a></h3>
+      <p>Browser-native port of Chocolate Doom compiled to WebAssembly with zero plugin dependencies.</p>
+      <p><b>Highlights:</b> Emscripten C/C++ build pipeline, asset preloading, and low-latency browser execution.</p>
+      <p><code>C/C++</code> <code>WebAssembly</code> <code>Emscripten</code> <code>JavaScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/KhannaSparsh0001/me">Personal Portfolio OS</a> &nbsp;·&nbsp; <a href="https://www.sparshkhanna.xyz/">Live Demo ↗</a></h3>
+      <p>Static Windows 95 operating system simulation running entirely in the browser—complete with draggable windows, functional desktop apps, and zero-backend guestbook persistence via the GitHub Issues API.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>GitHub Issues API</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Technical Skills
+## Technical Stack
 
-| Area | Technologies |
+| Domain | Technologies |
 | :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, C++, Java, SQL, HTML5, CSS3, LaTeX |
-| **AI / ML & Data** | PyTorch, TensorFlow, Keras, LangChain, ONNX, InsightFace, scikit-learn, Pandas, NumPy, Ollama |
-| **Frontend & Desktop** | React, Vite, React Router, React Hook Form, Tauri, WebAssembly (Emscripten) |
-| **Backend & Databases** | Django, Flask, Jinja, MySQL, MariaDB, MongoDB |
-| **Web3 & Tooling** | Web3.py, Solidity, IPFS, Git, GitHub, GitLab CI, Postman, Power BI, Figma |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=F7DF1E) ![C++](https://img.shields.io/badge/C++-1E293B?style=flat-square&logo=cplusplus&logoColor=00599C) ![Java](https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=ED8B00) ![LaTeX](https://img.shields.io/badge/LaTeX-1E293B?style=flat-square&logo=latex&logoColor=008080) |
+| **AI / ML & Data** | ![PyTorch](https://img.shields.io/badge/PyTorch-1E293B?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1E293B?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Keras](https://img.shields.io/badge/Keras-1E293B?style=flat-square&logo=keras&logoColor=D00000) ![LangChain](https://img.shields.io/badge/LangChain-1E293B?style=flat-square&logo=langchain&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1E293B?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![Pandas](https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=4DABCF) |
+| **Frontend & Desktop** | ![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=646CFF) ![React Router](https://img.shields.io/badge/React_Router-1E293B?style=flat-square&logo=reactrouter&logoColor=CA4245) ![Tauri](https://img.shields.io/badge/Tauri-1E293B?style=flat-square&logo=tauri&logoColor=FFC131) ![HTML5](https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css3&logoColor=1572B6) |
+| **Backend & Databases** | ![Django](https://img.shields.io/badge/Django-1E293B?style=flat-square&logo=django&logoColor=44B78B) ![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1) ![MariaDB](https://img.shields.io/badge/MariaDB-1E293B?style=flat-square&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=47A248) |
+| **DevOps, Web3 & Tools** | ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05033) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-1E293B?style=flat-square&logo=gitlab&logoColor=FC6D26) ![Solidity](https://img.shields.io/badge/Solidity-1E293B?style=flat-square&logo=solidity&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-1E293B?style=flat-square&logo=postman&logoColor=FF6C37) ![Power BI](https://img.shields.io/badge/Power_BI-1E293B?style=flat-square&logo=powerbi&logoColor=F2C811) ![Figma](https://img.shields.io/badge/Figma-1E293B?style=flat-square&logo=figma&logoColor=F24E1E) |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=KhannaSparsh0001&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&border_color=30363D" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhannaSparsh0001&layout=compact&theme=github_dark&border_color=30363D" alt="Top Languages" />
+</div>
 
 ---
 
