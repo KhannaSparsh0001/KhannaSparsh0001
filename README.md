@@ -70,15 +70,6 @@ Building production systems across edge AI, computer vision, and full-stack web 
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=KhannaSparsh0001&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&border_color=30363D" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhannaSparsh0001&layout=compact&theme=github_dark&border_color=30363D" alt="Top Languages" />
-</div>
-
----
-
 ## Achievements & Certifications
 
 - **Hackathon Winner** — Base44, Sarvam AI, and Expo tracks
